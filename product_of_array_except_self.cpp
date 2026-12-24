@@ -29,8 +29,36 @@
 // }
 
 // prefix and suffix approach
-#include <iostream>
-#include <vector>
+// #include <iostream>
+// #include <vector>
+// using namespace std;
 
-using namespace std;
+
+// vector<int> productExceptSelfPrefixSuffix(vector<int>& nums) {
+//     int n = static_cast<int>(nums.size());
+//     vector<int> prefix(n, 1);
+//     vector<int> suffix(n, 1);
+//     vector<int> newProd(n, 1);
+//     for(int i=1;i<n;i++){
+//         prefix[i]=prefix[i-1]*nums[i-1];
+//     }
+//     for(int i=n-2;i>=0;i--){
+//           suffix[i]=suffix[i+1]*nums[i+1];
+//     }
+//     for(int i=0;i<n;i++){
+//     newProd[i]=prefix[i]*suffix[i];
+//     }
+//     return newProd;
+// }
+
+// int main() {
+//     vector<int> nums = {1, 2, 3, 3};
+//     vector<int> ans = productExceptSelfPrefixSuffix(nums);
+
+//     for (int i = 0; i < static_cast<int>(ans.size()); i++) {
+//         cout << ans[i] << " ";
+//     }
+//     cout << "\n";
+//     return 0;
+// }
 
