@@ -1,12 +1,18 @@
 #include <iostream>
 #include <vector>
+#include <list>
+#include <deque>
+#include <stack>
+#include <queue>
+#include <map>
+
 using namespace std;
 
 int main()
 {
 
-    vector<int> vec = {1, 2, 3, 4, 5};
-    vector<int> vec2(5, 10);
+    // vector<int> vec = {1, 2, 3, 4, 5};
+    // vector<int> vec2(5, 10);
     // vector<int> vec;
 
     // vec.push_back(1);
@@ -31,14 +37,155 @@ int main()
 
     // vec.insert(vec.begin()+2,100);
 
-    vec.clear();
+    // vec.clear();
 
-    for (int val : vec)
-    {
-        cout << val << "is empty" << endl;
+    // for (int val : vec)
+    // {
+    //     cout << val << "is empty" << endl;
+    // }
+
+    // cout << "is empty" << vec.empty() << endl;
+
+    // itterator in c++
+
+    // vector<int> vec = {1, 2, 3, 4, 5};
+    // vector<int>::iterator it;
+    // for reverse loop
+    // vector<int>::reverse_iterator it;
+
+    // forward loop
+    // for(it=vec.begin();it!=vec.end();it++){
+    //     cout<<*(it)<<" ";
+    // }
+
+    // reverse loop
+    // for (it = vec.rbegin(); it != vec.rend(); it++)
+    // {
+    //     cout << *(it) << " ";
+    // }
+
+    // easy syntex
+    // for (auto it = vec.rbegin(); it != vec.rend(); it++)
+    // {
+    //     cout << *(it) << " ";
+    // }
+
+    // list
+    // list<int> l;
+    // l.push_back(1);
+    // l.push_back(2);
+    // l.push_front(3);
+    // l.push_front(5);
+    // l.pop_back();
+    // l.pop_front();
+
+    // another way to initilize list
+    // list<int> l = {1, 2, 3, 4};
+
+    // deque
+    // deque<int>d;
+
+    // d.push_back(2);
+    // d.push_back(3);
+    // d.push_front(9);
+
+    // pair
+    // pair<int, string> pr = {2, "abdullah"};
+    // cout << pr.first << pr.second << endl;
+
+    // pari of pair
+    // pair<int,pair<string,int>> pr1={1,{"abdullah",3}};
+    // cout<<pr1.first<<pr1.second.first<<pr1.second.second<<endl;
+
+    // vector of pair
+    // vector<pair<int,int>>vp={{1,2},{3,3},{4,3}};
+    // for(pair<int,int>v:vp){
+    //     cout<<v.first<<v.second<<endl;
+    // }
+
+    // push back and emplace_back used in vector of pair
+    // vector<pair<int, int>> vp = {{1, 2}, {3, 3}, {4, 3}};
+    // vp.push_back({5, 6});
+    // vp.emplace_back(6, 7);
+    // for (pair<int, int> v : vp)
+    // {
+    //     cout << v.first << v.second << endl;
+    // }
+
+    // stack
+    // stack<int> st;
+    // st.push(2);
+    // st.push(3);
+    // st.push(4);
+    // cout << st.top() << endl;
+
+    // loop in stack
+    // stack<int> st;
+    // st.push(2);
+    // st.push(3);
+    // st.push(4);
+    // while(!st.empty()){
+    //        cout<<st.top()<<endl;
+    //        st.pop();
+    // }
+
+    // swap stack value
+    // stack<int> st;
+    // st.push(2);
+    // st.push(3);
+    // st.push(4);
+
+    // stack<int> st2;
+    // st2.swap(st);
+
+    // cout << "size of s1" << " " << st.size() << endl;
+    // cout << "size of s2" << " " << st2.size() << endl;
+
+    // qeue
+    // queue<int> q;
+    // q.push(1);
+    // q.push(2);
+    // q.push(3);
+
+    // while (!q.empty())
+    // {
+    //     cout << q.front() << endl;
+    //     q.pop();
+    // }
+
+    // priority qeue
+    // priority_queue<int> pq;
+    // pq.push(2);
+    // pq.push(10);
+    // pq.push(5);
+    // pq.push(6);
+    // while (!pq.empty())
+    // {
+    //     cout << pq.top() << endl;
+    //     pq.pop();
+    // }
+
+    // reverse priority qeue
+    // priority_queue<int, vector<int>,greater<int>> pq;
+    // pq.push(2);
+    // pq.push(10);
+    // pq.push(5);
+    // pq.push(6);
+    // while (!pq.empty())
+    // {
+    //     cout << pq.top() << endl;
+    //     pq.pop();
+    // }
+
+    // map
+    map<string,int> m;
+    m["tv"]=50;
+    m["laptop"]=100;
+    m["headphone"]=50;
+
+    for(auto p:m){
+        cout<<p.first<<p.second<<endl;
     }
-
-    cout << "is empty" << vec.empty() << endl;
 
     return 0;
 }
