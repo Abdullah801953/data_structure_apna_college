@@ -5,6 +5,9 @@
 #include <stack>
 #include <queue>
 #include <map>
+#include <unordered_map>
+#include <set>
+#include <algorithm>
 
 using namespace std;
 
@@ -178,13 +181,105 @@ int main()
     // }
 
     // map
-    map<string,int> m;
-    m["tv"]=50;
-    m["laptop"]=100;
-    m["headphone"]=50;
+    // map<string, int> m;
+    // m["tv"] = 50;
+    // m["laptop"] = 100;
+    // m["headphone"] = 50;
+    // m["tablet"] = 120;
+    // m["watch"] = 50;
 
-    for(auto p:m){
-        cout<<p.first<<p.second<<endl;
+    // m.insert({"camera", 25});
+
+    // m.erase("tv");
+
+    // for (auto p : m)
+    // {
+    //     cout << p.first << " " << p.second << endl;
+    // }
+
+    // cout << "count = " << m.count("laptop") << endl;
+    // cout << "laptop value = " << m["laptop"] << endl;
+
+    // if(m.find("camera") !=m.end()){
+    //     cout<<"found";
+    // }else{
+    //     cout<<"not found";
+    // }
+
+    // multi map
+    // multimap<string, int> m;
+    // m.emplace("tv", 100);
+    // m.emplace("tv", 100);
+    // m.emplace("tv", 100);
+    // m.emplace("tv", 100);
+
+    // m.erase("tv");
+    // for (auto c : m)
+    // {
+    //     cout << c.first << " " << c.second << endl;
+    // }
+
+    // unordeard map
+    // unordered_map<string, int> m;
+
+    // m.emplace("tv", 100);
+    // m.emplace("laptop", 100);
+    // m.emplace("fridge", 100);
+    // m.emplace("watch", 100);
+
+    // for (auto c : m)
+    // {
+    //     cout << c.first << " " << c.second << endl;
+    // }
+
+    // set
+    // set<int>s;
+    // s.insert(1);
+    // s.insert(2);
+    // s.insert(3);
+    // s.insert(4);
+    // s.insert(5);
+
+    // for(auto c:s){
+    //     cout<<c;
+    // }
+
+    // algorithms
+    // sorting algo
+    // int arr[5] = {3, 5, 1, 8, 2};
+
+    // sort(arr,arr+5);
+
+    // for (int s : arr)
+    // {
+    //     cout << s<<" ";
+    // }
+
+    // sorting for vector
+    // vector<int> vec = {3, 5, 1, 8, 2};
+    // sort(vec.begin(), vec.end());
+    // for (auto val : vec)
+    // {
+    //     cout << val << " " << endl;
+    // }
+
+    // sorting for vector in descending order
+    // vector<int> vec = {3, 5, 1, 8, 2};
+    // sort(vec.begin(), vec.end(), greater<int>());
+
+    // for (auto val : vec)
+    // {
+    //     cout << val << " " << endl;
+    // }
+
+    // sorting for pair vector
+    vector<pair<int, int>> vec = {{3, 1}, {2, 1}, {7, 1}, {5, 2}};
+
+    sort(vec.begin(), vec.end());
+
+    for (auto val : vec)
+    {
+        cout << val.first << val.second << endl;
     }
 
     return 0;
