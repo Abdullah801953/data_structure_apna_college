@@ -1,7 +1,7 @@
 // two sum brute force
-// #include <iostream>
-// #include <vector>
-// using namespace std;
+#include <iostream>
+#include <vector>
+using namespace std;
 
 // int twoSum(vector<int> &nums, int target)
 // {
@@ -23,8 +23,11 @@
 // int main()
 // {
 //     vector<int> nums = {2, 7, 11, 15};
-//     int target = 18;
+//     int target = 9;
 //     twoSum(nums,target);
 //     return 0;
 // }
+
+// using optiomal approach
+
 

@@ -11,6 +11,14 @@
 
 using namespace std;
 
+bool comprator(pair<int, int> p1, pair<int, int> p2)
+{
+    if (p1.second < p2.second)
+        return true;
+    else
+        return false;
+}
+
 int main()
 {
 
@@ -273,14 +281,51 @@ int main()
     // }
 
     // sorting for pair vector
-    vector<pair<int, int>> vec = {{3, 1}, {2, 1}, {7, 1}, {5, 2}};
+    // vector<pair<int, int>> vec = {{3, 1}, {2, 1}, {7, 1}, {5, 2}};
 
-    sort(vec.begin(), vec.end());
+    // sort(vec.begin(), vec.end());
 
-    for (auto val : vec)
-    {
-        cout << val.first << val.second << endl;
-    }
+    // for (auto val : vec)
+    // {
+    //     cout << val.first << val.second << endl;
+    // }
+
+    // sorting for pair with coustom logic
+
+    // vector<pair<int, int>> vec = {{3, 1}, {2, 1}, {7, 1}, {5, 2}};
+    // sort(vec.begin(), vec.end(),comprator);
+    // for (auto val : vec)
+    // {
+    //     cout << val.first << val.second << endl;
+    // }
+
+    // reverse vector
+    // vector<int> vec = {1, 2, 3, 4, 5};
+    // reverse(vec.begin(), vec.end());
+    // for (auto val : vec)
+    // {
+    //     cout << val << "\n"
+    //          << endl;
+    //     }
+
+    // reverse vector for some range
+    // vector<int> vec = {1, 2, 3, 4, 5};
+    // reverse(vec.begin() + 1, vec.begin() + 3);
+    // for (auto val : vec)
+    // {
+    //     cout << val << endl;
+    // }
+
+    // swap, main and max
+    // int a = 4, b = 3;
+    // swap(a, b);
+    // cout << a << b << endl;
+
+    // cout << "min val" << min(2, 3) << "max val" << max(2, 3);
+
+    // fin max element of vector using max_element
+    vector<int> vec = {1, 2, 3, 4, 6};
+    cout << *(max_element(vec.begin(), vec.end())) << endl;
 
     return 0;
 }
